@@ -63,6 +63,7 @@ kecuali = [
   "bigxixi/Sketch2AE",
   "blixvip/MotionClone",
   "blixvip/NullMotion",
+  "Bomx/OpenVideo",
   "Bomx/super-video-maker-skill",
   "calesthio/OpenMontage",
   "cclank/lanshu-awesome-ai-video-kit",
@@ -95,8 +96,10 @@ kecuali = [
   "Endless1936/cut-motion",
   "erduo1998-cell/erduo-broll-loop-engineering",
   "erhanmeydan/kilnframe",
+  "ersinkoc/AI-Video-Factory",
   "feicaiclub/video-spec-builder",
   "feitangyuan/onetake",
+  "Felpborges/claude-video",
   "fliptheweb/motion-ui-design",
   "foobar404/wave.js",
   "gatewai-dev/framefields",
@@ -136,6 +139,7 @@ kecuali = [
   "kaitranntt/ccs",
   "kajisho5/ffmpeg-skill",
   "kangarooking/promo-creator-skills",
+  "kelano86/what-if-animation",
   "kevin-ssy/Optical-Flow-Guided-Feature",
   "Kianzzz/xilo-opus-video",
   "kopiro/siriwave",
@@ -158,10 +162,12 @@ kecuali = [
   "lovisdotio/motion2code",
   "Markjinli/awesome-hyperframes-prompt",
   "mattboldt/typed.js",
+  "mattypark/Motion-graphics-skill",
   "maxwellito/vivus",
   "merri-ment/lazy-line-painter",
   "michaelvillar/dynamics.js",
   "michalparkola/tapestry-skills",
+  "mileson/chaojifeng-video-content-creator",
   "mixpeek/amux",
   "moritzkremb/framejam",
   "Mort1d/motion-graphics-skills",
@@ -179,6 +185,7 @@ kecuali = [
   "Nexting-ai/nexting",
   "nexu-io/html-anything",
   "nexu-io/motion-anything",
+  "nexu-io/openmotion",
   "nodetool-ai/nodetool",
   "Nodlik/react-pageflip",
   "nolangz/pixel2motion",
@@ -251,6 +258,7 @@ kecuali = [
   "yihui-dev/awesome-claude-motion-videos",
   "yihui-dev/awesome-opus5-5-videos",
   "ymybxx/SoloMCN",
+  "ythx-101/live-panel-skill",
   "zenstory-ai/drama-skills",
   "zenstory-ai/video-recap-skills",
   "ZeroLu/awesome-claude-motion-graphics",
@@ -421,6 +429,18 @@ kategori = "skil"
 
 [[entri]]
 repo = "zz41354899/mografy"
+kategori = "pemapar"
+
+[[entri]]
+repo = "Moh4696/cinematic-skill"
+kategori = "skil"
+
+[[entri]]
+repo = "krisyangdev/motionboard"
+kategori = "skil"
+
+[[entri]]
+repo = "givemotion/givemotion"
 kategori = "pemapar"
 
 # ── Prompt (K10: lima kategori; kategori kosong tidak dipapar) ─────────────────────────────────────────────────────────
