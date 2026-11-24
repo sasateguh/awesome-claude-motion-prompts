@@ -37,6 +37,7 @@ kecuali = [
   "Alexwtlf/agentic-product-demo",
   "alioshr/memory-bank-mcp",
   "Alisa0808/vox-director",
+  "alisadiq-ai/favstash-ai-video-editing-skills",
   "alyssaxuu/motionity",
   "andremion/Music-Player",
   "andyhuo520/digital-human-koubo",
@@ -46,6 +47,7 @@ kecuali = [
   "appariciojunior/video-editor-skills",
   "AprilNEA/AChat",
   "arla6ka/design.how",
+  "artemnovitckii/claude-editing-skills",
   "artokun/comfyui-mcp",
   "ashishgogula/coverflow",
   "astrofox-io/astrofox",
@@ -91,6 +93,7 @@ kecuali = [
   "drawcall/Proton",
   "Ebony-Vinyl/EAC-design-world",
   "echris6/motion-video-kit",
+  "edenfunf/reelmimic",
   "EGSECDA/vocaloid-style-mv-pipeline",
   "Endless1936/book-video",
   "Endless1936/cut-motion",
@@ -102,6 +105,7 @@ kecuali = [
   "Felpborges/claude-video",
   "fliptheweb/motion-ui-design",
   "foobar404/wave.js",
+  "francozanardi/tscaps",
   "gatewai-dev/framefields",
   "geekjourneyx/hyperframes-motion-director",
   "GetStream/motionscape-app",
@@ -112,6 +116,7 @@ kecuali = [
   "GTKottman/mortiflix-oss",
   "guanmo-ai/awesome-ai-motion",
   "Hainrixz/editor-pro-max",
+  "Hainrixz/motion-architect",
   "hassancs91/claude-faceless-shorts-creator",
   "hassancs91/claude-youtube-editor",
   "HeyChengC/vibe-knowledge-film",
@@ -139,6 +144,7 @@ kecuali = [
   "kaitranntt/ccs",
   "kajisho5/ffmpeg-skill",
   "kangarooking/promo-creator-skills",
+  "kaomei/stickman-video-director",
   "kelano86/what-if-animation",
   "kevin-ssy/Optical-Flow-Guided-Feature",
   "Kianzzz/xilo-opus-video",
@@ -152,6 +158,7 @@ kecuali = [
   "leggedrobotics/free_gait",
   "lemomo-ai/lemo-opuscar",
   "lemomo-ai/lemo-wake",
+  "LemonFace0309/charles-skills",
   "Leonxlnx/cinetic",
   "LiamGvchi/gc-still-image-motion-director",
   "liangdabiao/hyperframes-fix",
@@ -169,6 +176,7 @@ kecuali = [
   "michalparkola/tapestry-skills",
   "mileson/chaojifeng-video-content-creator",
   "mixpeek/amux",
+  "Moh4696/open-3d-skills",
   "moritzkremb/framejam",
   "Mort1d/motion-graphics-skills",
   "motionvideohq/motionvideo.xyz",
@@ -205,6 +213,7 @@ kecuali = [
   "pengchujin/livecanvas",
   "pipeboard-co/meta-ads-mcp",
   "pireel/pireel",
+  "pugarte7/spanish-top-tech-companies",
   "pycodebr/heditor",
   "rediumvex/ai-video-generator-claude",
   "rehan-remade/universal-modder",
@@ -259,6 +268,7 @@ kecuali = [
   "yihui-dev/awesome-opus5-5-videos",
   "ymybxx/SoloMCN",
   "ythx-101/live-panel-skill",
+  "Yuan-ManX/open-motion",
   "zenstory-ai/drama-skills",
   "zenstory-ai/video-recap-skills",
   "ZeroLu/awesome-claude-motion-graphics",
@@ -428,7 +438,7 @@ repo = "win4r/video-director"
 kategori = "skil"
 
 [[entri]]
-repo = "zz41354899/mografy"
+repo = "mografy/mografy"
 kategori = "pemapar"
 
 [[entri]]
@@ -442,6 +452,18 @@ kategori = "skil"
 [[entri]]
 repo = "givemotion/givemotion"
 kategori = "pemapar"
+
+[[entri]]
+repo = "zeative/motion-educator"
+kategori = "skil"
+
+[[entri]]
+repo = "sharbelxyz/motion-director"
+kategori = "skil"
+
+[[entri]]
+repo = "qualixar/brief2mp4"
+kategori = "skil"
 
 # ── Prompt (K10: lima kategori; kategori kosong tidak dipapar) ─────────────────────────────────────────────────────────
 
