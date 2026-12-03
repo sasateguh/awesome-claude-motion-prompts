@@ -90,6 +90,7 @@ kecuali = [
   "decolua/9remote",
   "delexw/motion-graphics-agent",
   "devswha/ovis",
+  "dr-shuyangsun/Optical-Flow-Guided-Feature",
   "drawcall/Proton",
   "Ebony-Vinyl/EAC-design-world",
   "echris6/motion-video-kit",
@@ -100,14 +101,17 @@ kecuali = [
   "erduo1998-cell/erduo-broll-loop-engineering",
   "erhanmeydan/kilnframe",
   "ersinkoc/AI-Video-Factory",
+  "fahniazz/claude-shorts-skills",
   "feicaiclub/video-spec-builder",
   "feitangyuan/onetake",
   "Felpborges/claude-video",
   "fliptheweb/motion-ui-design",
   "foobar404/wave.js",
   "francozanardi/tscaps",
+  "frankxai/awesome-motion-design-agent-skills",
   "gatewai-dev/framefields",
   "geekjourneyx/hyperframes-motion-director",
+  "geosigno/simpleParallax.js",
   "GetStream/motionscape-app",
   "Golden-Promise/vscode-cc-switch",
   "gongnyang/reelforge",
@@ -135,6 +139,7 @@ kecuali = [
   "ItsssssJack/claude-video-2",
   "jacklam718/react-native-modals",
   "jaityron/new-pac-wiki",
+  "jasonc00person/claude-copy-style",
   "Jaycheng1103/chatgpt-video-editing-skills",
   "jeszhou/overlay-studio",
   "jianxinss/iching-64-motion",
@@ -148,6 +153,7 @@ kecuali = [
   "kelano86/what-if-animation",
   "kevin-ssy/Optical-Flow-Guided-Feature",
   "Kianzzz/xilo-opus-video",
+  "kingselyjoe/video-shotcraft-dsh",
   "kopiro/siriwave",
   "krusemediallc/video-editor-agent",
   "kurbaitaev/ghost-editor",
@@ -167,6 +173,7 @@ kecuali = [
   "LottieFiles/dotlottie-web",
   "louisedesadeleer/clipify",
   "lovisdotio/motion2code",
+  "lumtekvn/lumreels",
   "Markjinli/awesome-hyperframes-prompt",
   "mattboldt/typed.js",
   "mattypark/Motion-graphics-skill",
@@ -248,6 +255,7 @@ kecuali = [
   "theatre-js/theatre",
   "tixl3d/tixl",
   "triggerjs/trigger",
+  "tt-a1i/archify",
   "tugrawork-creator/saas-motion-kit",
   "tuzhechen2005/opus-video-skills",
   "unclejobs-ai/motion-video-skill",
@@ -255,6 +263,7 @@ kecuali = [
   "UPC-ViRVIG/SparsePoser",
   "Upload-Post/avatar-mix",
   "usablica/kissui.scrollanim",
+  "vargHQ/skills",
   "Vincentwei1021/anything2explainer",
   "Vincentwei1021/video-talkcraft",
   "vizzuhq/vizzu-lib",
@@ -402,7 +411,7 @@ repo = "LottieFiles/motion-design-skill"
 kategori = "skil"
 
 [[entri]]
-repo = "digitalsamba/claude-code-video-toolkit"
+repo = "digitalsamba/agent-video-toolkit"
 kategori = "skil"
 
 [[entri]]
@@ -458,11 +467,19 @@ repo = "zeative/motion-educator"
 kategori = "skil"
 
 [[entri]]
+repo = "petergyang/video-explainer"
+kategori = "skil"
+
+[[entri]]
 repo = "sharbelxyz/motion-director"
 kategori = "skil"
 
 [[entri]]
 repo = "qualixar/brief2mp4"
+kategori = "skil"
+
+[[entri]]
+repo = "kiselas/every-frame-is-code"
 kategori = "skil"
 
 # ── Prompt (K10: lima kategori; kategori kosong tidak dipapar) ─────────────────────────────────────────────────────────
