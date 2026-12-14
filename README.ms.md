@@ -593,42 +593,41 @@ ikon atau fon dari luar.
 
 ## Pemapar kod ke video
 
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - ★ 96.9k+ · Apache-2.0 · 2026-12 — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - ★ 78.1k+ · lesen lain · 2026-12 — 🎥 Make videos programmatically with React.
-- [3b1b/manim](https://github.com/3b1b/manim) - ★ 97.4k+ · MIT · 2026-09 — Animation engine for explanatory math videos.
-- [ManimCommunity/manim](https://github.com/ManimCommunity/manim) - ★ 43.6k+ · MIT · 2026-12 — A community-maintained Python framework for creating mathematical animations.
-- [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) - ★ 20.8k+ · MIT · 2026-07 — Visualize Your Ideas With Code.
-- [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) - ★ 6.2k+ · MIT · 2026-12 — programmatic video rendering framework that is actually fast.
-- [nexu-io/html-video](https://github.com/nexu-io/html-video) - ★ 4.9k+ · Apache-2.0 · 2026-11 — Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - ★ 103.6k+ · Apache-2.0 · 2026-12 — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - ★ 79.4k+ · lesen lain · 2026-12 — 🎥 Make videos programmatically with React.
+- [3b1b/manim](https://github.com/3b1b/manim) - ★ 97.7k+ · MIT · 2026-09 — Animation engine for explanatory math videos.
+- [ManimCommunity/manim](https://github.com/ManimCommunity/manim) - ★ 44.1k+ · MIT · 2026-12 — A community-maintained Python framework for creating mathematical animations.
+- [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) - ★ 21k+ · MIT · 2026-07 — Visualize Your Ideas With Code.
+- [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) - ★ 7.1k+ · MIT · 2026-12 — programmatic video rendering framework that is actually fast.
+- [nexu-io/html-video](https://github.com/nexu-io/html-video) - ★ 5k+ · Apache-2.0 · 2026-11 — Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.
 - [midrender/revideo](https://github.com/midrender/revideo) - ★ 4.2k+ · MIT · 2026-07 — Create Videos with Code.
-- [givemotion/givemotion](https://github.com/givemotion/givemotion) - ★ 130+ · MIT · 2026-12 — Make videos with AI, free and open source (MIT). A code-to-video engine for AI agents: the agent writes HTML/CSS, checks and previews its own video, and renders MP4.
+- [givemotion/givemotion](https://github.com/givemotion/givemotion) - ★ 550+ · MIT · 2026-12 — Make videos with AI, free and open source (MIT). A code-to-video engine for AI agents: the agent writes HTML/CSS, checks and previews its own video, and renders MP4.
 - [BintzGavin/helios](https://github.com/BintzGavin/helios) - ★ 130+ · Apache-2.0 · 2026-11 — Programmatic video creation with web technologies you already know. CSS animations just work.
 - [mografy/mografy](https://github.com/mografy/mografy) - ★ 80+ · MIT · 2026-12 — Create, preview, and export Canvas motion graphics with Claude Code or Codex. Local-first and open source, with MP4, Lottie, and SVGA export.
 
 ## Pustaka animasi web
 
-- [juliangarnier/anime](https://github.com/juliangarnier/anime) - ★ 75.5k+ · MIT · 2026-12 — JavaScript animation engine.
-- [motiondivision/motion](https://github.com/motiondivision/motion) - ★ 36.1k+ · MIT · 2026-12 — A modern animation library for React and JavaScript.
+- [juliangarnier/anime](https://github.com/juliangarnier/anime) - ★ 75.8k+ · MIT · 2026-12 — JavaScript animation engine.
+- [motiondivision/motion](https://github.com/motiondivision/motion) - ★ 36.5k+ · MIT · 2026-12 — A modern animation library for React and JavaScript.
 - [mojs/mojs](https://github.com/mojs/mojs) - ★ 18.9k+ · MIT · 2026-07 — The motion graphics toolbelt for the web.
 
 ## Skil dan templat Claude
 
-- [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - ★ 25.5k+ · Apache-2.0 · 2026-12 — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
-- [latent-spaces/brag](https://github.com/latent-spaces/brag) - ★ 23.6k+ · MIT · 2026-11 — You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.
-- [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) - ★ 4.2k+ · MIT · 2026-11 — Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.
-- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) - ★ 2.9k+ · MIT · 2026-12 — Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents.
-- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - ★ 2.1k+ · MIT · 2026-12 — Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map route, exploded view, line graph.
-- [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) - ★ 1.4k+ · MIT · 2026-11 — Agent skill for narrated cinematic films built entirely from code.
-- [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) - ★ 1.6k+ · MIT · 2026-08 — Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.
-- [petergyang/video-explainer](https://github.com/petergyang/video-explainer) - ★ 800+ · MIT · 2026-11 — Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style.
-- [win4r/video-director](https://github.com/win4r/video-director) - ★ 580+ · MIT · 2026-12 — A Claude skill for directing, building and verifying code-rendered videos (HTML/Canvas → MP4): principles, gated workflow, QA scripts and evals.
-- [Sunwood-ai-labs/hyperframes-motion-reel-skill](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) - ★ 220+ · MIT · 2026-09 — 🎬 Claude Code skill for showreel-grade, beat-synced motion graphics with HyperFrames (HTML + GSAP + SVG + Canvas, Apache-2.0) — 120 BPM / 60 FPS to MP4.
-- [zeative/motion-educator](https://github.com/zeative/motion-educator) - ★ 140+ · MIT · 2026-11 — Agent skill + film engine for teardown-style educational videos: 3D replicas of real things, product-film camera moves, pinned labels, one-take narration, music and SFX. Storyboard first, built in HTML, GSAP and three.js, rendered frame by frame.
-- [qualixar/brief2mp4](https://github.com/qualixar/brief2mp4) - ★ 100+ · MIT · 2026-11 — Claude Code and Codex skill: turn a written brief into a finished, checked MP4. Motion graphics, explainer videos and documentaries, YouTube Shorts, 3D and Blender animation, 82 art forms, talking characters. Also installs brief2motion for animated websites. Free, MIT.
-- [krisyangdev/motionboard](https://github.com/krisyangdev/motionboard) - ★ 70+ · MIT · 2026-12 — Launch videos and motion graphics with your coding agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot): free HyperFrames skill + 120 shot recipes.
-- [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code) - ★ 100+ · MIT · 2026-10 — Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame. Canvas 2D, WebGL, Three.js, GLSL, Web Audio.
-- [sharbelxyz/motion-director](https://github.com/sharbelxyz/motion-director) - ★ 80+ · MIT · 2026-10 — Branded motion graphics from one prompt: launch films, B-roll and transparent overlays, rendered locally. A skill for Claude Code, Codex and Hermes.
-- [jhartquist/claude-remotion-kickstart](https://github.com/jhartquist/claude-remotion-kickstart) - ★ 120+ · MIT · 2025-12 — Create videos programmatically with Claude Code and Remotion.
+- [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - ★ 27k+ · Apache-2.0 · 2026-12 — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+- [latent-spaces/brag](https://github.com/latent-spaces/brag) - ★ 24.1k+ · MIT · 2026-11 — You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.
+- [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) - ★ 4.5k+ · MIT · 2026-11 — Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.
+- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) - ★ 3k+ · MIT · 2026-12 — Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents.
+- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - ★ 2.7k+ · MIT · 2026-12 — Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
+- [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) - ★ 1.8k+ · MIT · 2026-12 — Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.
+- [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) - ★ 1.8k+ · MIT · 2026-11 — Agent skill for narrated cinematic films built entirely from code.
+- [petergyang/video-explainer](https://github.com/petergyang/video-explainer) - ★ 850+ · MIT · 2026-11 — Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style.
+- [win4r/video-director](https://github.com/win4r/video-director) - ★ 600+ · MIT · 2026-12 — A Claude skill for directing, building and verifying code-rendered videos (HTML/Canvas → MP4): principles, gated workflow, QA scripts and evals.
+- [zeative/motion-educator](https://github.com/zeative/motion-educator) - ★ 150+ · MIT · 2026-12 — Agent skill + film engine for teardown-style educational videos: 3D replicas of real things, product-film camera moves, pinned labels, one-take narration, music and SFX. Storyboard first, built in HTML, GSAP and three.js, rendered frame by frame.
+- [Sunwood-ai-labs/hyperframes-motion-reel-skill](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) - ★ 230+ · MIT · 2026-09 — 🎬 Claude Code skill for showreel-grade, beat-synced motion graphics with HyperFrames (HTML + GSAP + SVG + Canvas, Apache-2.0) — 120 BPM / 60 FPS to MP4.
+- [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code) - ★ 130 · MIT · 2026-12 — Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame. Canvas 2D, WebGL, Three.js, GLSL, Web Audio.
+- [qualixar/brief2mp4](https://github.com/qualixar/brief2mp4) - ★ 120+ · MIT · 2026-12 — Claude Code and Codex skill: turn a written brief into a finished, checked MP4. Motion graphics, explainer videos and documentaries, YouTube Shorts, 3D and Blender animation, 82 art forms, talking characters. Also installs brief2motion for animated websites. Free, MIT.
+- [krisyangdev/motionboard](https://github.com/krisyangdev/motionboard) - ★ 80+ · MIT · 2026-12 — Launch videos and motion graphics with your coding agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot): free HyperFrames skill + 120 shot recipes.
+- [sharbelxyz/motion-director](https://github.com/sharbelxyz/motion-director) - ★ 90+ · MIT · 2026-10 — Branded motion graphics from one prompt: launch films, B-roll and transparent overlays, rendered locally. A skill for Claude Code, Codex and Hermes.
 
 ## Tanpa setup
 
